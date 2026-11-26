@@ -1,0 +1,6 @@
+{
+  "name": "Embroidery Salary Calculator",
+  "description": "एम्ब्रॉयडरी मशीन की स्टिच के हिसाब से रोज़ की सैलरी, मासिक रिपोर्ट, मल्टी-मशीन रेट और PDF/Excel एक्सपोर्ट का आसान हिसाब।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

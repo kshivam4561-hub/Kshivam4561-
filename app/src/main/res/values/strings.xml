@@ -1,0 +1,95 @@
+<resources>
+    <string name="app_name">Embroidery Salary Calculator</string>
+    <string name="app_subtitle">कढ़ाई मशीन सैलरी और स्टिच हिसाब</string>
+
+    <!-- Navigation Tabs -->
+    <string name="nav_calculator">कैलकुलेटर</string>
+    <string name="nav_records">रिकॉर्ड</string>
+    <string name="nav_report">रिपोर्ट</string>
+    <string name="nav_machines">मशीनें</string>
+
+    <!-- Calculator Screen -->
+    <string name="calc_select_machine">मशीन चुनें</string>
+    <string name="calc_add_machine_short">+ नई मशीन</string>
+    <string name="calc_stitches_label">कुल Stitch (स्टिच संख्या डालें)</string>
+    <string name="calc_stitches_hint">जैसे: 150000</string>
+    <string name="calc_date_label">तारीख</string>
+    <string name="calc_note_label">नोट / शिफ्ट (वैकल्पिक)</string>
+    <string name="calc_note_hint">जैसे: दिन की शिफ्ट, साड़ी डिज़ाइन</string>
+    <string name="calc_button">कमाई निकालें (Calculate)</string>
+    <string name="calc_save_button">रोज़ के रिकॉर्ड में सेव करें</string>
+    <string name="calc_clear">साफ़ करें</string>
+    <string name="calc_result_title">आपकी अनुमानित कमाई</string>
+    <string name="calc_formula_hint">सूत्र: कुल Stitch × रेट ÷ 1,00,000</string>
+    <string name="calc_today_summary">आज की कुल कमाई</string>
+    <string name="calc_no_machine_title">पहले एक मशीन जोड़ें</string>
+    <string name="calc_no_machine_desc">कमाई का हिसाब लगाने के लिए अपनी एम्ब्रॉयडरी मशीन और उसका रेट जोड़ें।</string>
+    <string name="calc_saved_toast">रिकॉर्ड सफलतापूर्वक सेव हो गया!</string>
+    <string name="calc_invalid_stitches">कृपया सही Stitch संख्या डालें</string>
+
+    <!-- Daily Records Screen -->
+    <string name="records_title">दैनिक सैलरी रिकॉर्ड</string>
+    <string name="records_filter_all">सभी</string>
+    <string name="records_filter_today">आज</string>
+    <string name="records_filter_yesterday">कल</string>
+    <string name="records_filter_week">इस हफ्ते</string>
+    <string name="records_filter_month">इस महीने</string>
+    <string name="records_all_machines">सभी मशीनें</string>
+    <string name="records_empty_title">अभी कोई रिकॉर्ड नहीं है</string>
+    <string name="records_empty_desc">कैलकुलेटर से अपनी आज की स्टिच डालें और सेव करें। आपका हर दिन का हिसाब यहाँ सुरक्षित रहेगा।</string>
+    <string name="records_go_calculator">कैलकुलेटर खोलें</string>
+    <string name="records_edit_title">रिकॉर्ड बदलें (Edit)</string>
+    <string name="records_delete_title">रिकॉर्ड हटाएं?</string>
+    <string name="records_delete_message">क्या आप वाकई यह सैलरी रिकॉर्ड हटाना चाहते हैं? हटाने के बाद यह वापस नहीं आएगा।</string>
+    <string name="records_updated_toast">रिकॉर्ड अपडेट हो गया</string>
+    <string name="records_deleted_toast">रिकॉर्ड हटा दिया गया</string>
+
+    <!-- Monthly Report & Export Screen -->
+    <string name="report_title">सैलरी रिपोर्ट और एक्सपोर्ट</string>
+    <string name="report_today">आज की कमाई</string>
+    <string name="report_yesterday">कल की कमाई</string>
+    <string name="report_this_week">इस हफ्ते की कमाई</string>
+    <string name="report_this_month">इस महीने की कमाई</string>
+    <string name="report_machine_breakdown">हर मशीन की अलग कमाई</string>
+    <string name="report_all_machines_total">सभी मशीनों की कुल कमाई</string>
+    <string name="report_all_time_total">अब तक की कुल कमाई (सभी महीने)</string>
+    <string name="report_export_section">बैकअप और रिपोर्ट एक्सपोर्ट</string>
+    <string name="report_export_pdf_save">PDF सेव करें</string>
+    <string name="report_export_pdf_share">PDF शेयर करें</string>
+    <string name="report_export_excel_save">Excel सेव करें</string>
+    <string name="report_export_excel_share">Excel शेयर करें</string>
+    <string name="report_data_safe_banner">आपका सारा डेटा आपके मोबाइल में सुरक्षित रूप से सेव है। ऐप बंद करने के बाद भी सभी रिकॉर्ड सुरक्षित रहेंगे।</string>
+    <string name="report_no_month_data">इस महीने में अभी कोई रिकॉर्ड दर्ज नहीं है।</string>
+    <string name="report_export_success_pdf">PDF रिपोर्ट सफलतापूर्वक सेव हो गई!</string>
+    <string name="report_export_success_excel">Excel रिपोर्ट सफलतापूर्वक सेव हो गई!</string>
+    <string name="report_export_error">रिपोर्ट बनाने में समस्या आई, कृपया दोबारा प्रयास करें।</string>
+
+    <!-- Machines Screen -->
+    <string name="machines_title">मेरी एम्ब्रॉयडरी मशीनें</string>
+    <string name="machines_add">मशीन जोड़ें</string>
+    <string name="machines_edit">मशीन बदलें</string>
+    <string name="machines_name_label">मशीन का नाम</string>
+    <string name="machines_name_hint">जैसे: मशीन 1, ताजिमा 12 हेड</string>
+    <string name="machines_rate_label">1 लाख Stitch का रेट (₹)</string>
+    <string name="machines_rate_hint">जैसे: 190</string>
+    <string name="machines_rate_unit">प्रति 1 लाख Stitch</string>
+    <string name="machines_delete_title">मशीन हटाएं?</string>
+    <string name="machines_delete_message">यह मशीन सूची से हट जाएगी, लेकिन इस मशीन के पुराने सैलरी रिकॉर्ड सुरक्षित रहेंगे।</string>
+    <string name="machines_empty_title">कोई मशीन नहीं जुड़ी है</string>
+    <string name="machines_empty_desc">नई मशीन जोड़ने के लिए नीचे दिए गए \'मशीन जोड़ें\' बटन पर दबाएं।</string>
+    <string name="machines_saved_toast">मशीन सेव हो गई</string>
+    <string name="machines_deleted_toast">मशीन हटा दी गई</string>
+    <string name="machines_error_name">कृपया मशीन का नाम लिखें</string>
+    <string name="machines_error_rate">कृपया सही रेट डालें (0 से अधिक)</string>
+
+    <!-- Common Actions -->
+    <string name="action_save">सेव करें</string>
+    <string name="action_update">अपडेट करें</string>
+    <string name="action_cancel">रद्द करें</string>
+    <string name="action_delete">हटाएं</string>
+    <string name="action_edit">बदलें</string>
+    <string name="action_previous_month">पिछला महीना</string>
+    <string name="action_next_month">अगला महीना</string>
+    <string name="today_label">आज</string>
+    <string name="yesterday_label">कल</string>
+</resources>
